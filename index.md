@@ -3,7 +3,7 @@
 欢迎来到我的博客。KACN（[ka-cn.vip](www.ka-cn.vip)）专为海外用户而来，轻松破解充值难题，让你随时随地畅玩国内应用，纵享熟悉的娱乐与生活体验，真正实现”充值自由“！
 
 ## 文章列表
-- [海外用户怎么给花椒直播充值？支持哪些支付？](article1.html)
+- [快手充值方式｜海外第三方快手快币充值渠道怎么选，靠谱平台对比](kuaishou-chongzhi-fangshi.html)
 - [海外快手快币获取省钱实用攻略](article2.html)
 - [KA-CN 快币充值评测｜KACN 平台收费规则与价格对比](kuaibi.md)
 - [KA-CN, KACN 海外充值平台价格划算吗？真实平台测评](haiwaichongzhi.md)
