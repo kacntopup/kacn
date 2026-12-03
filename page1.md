@@ -178,6 +178,9 @@ description: ka-cn充值海外抖音儲值、B站電池、快手快幣、小紅�
 <a href="kuaishou-chongzhi.fangshi.html" class="article-item">
 <span class="article-item-title">快手充值方式｜海外第三方快手快币充值渠道怎么选，靠谱平台对比</span>
 <span class="article-arrow">閱讀 →</span>
+  <a href="douyin-zuanshi-huasuan.html" class="article-item">
+<span class="article-item-title">抖音钻石充值算怎么划算？kacn / ka-cn 海外充值价格实测</span>
+<span class="article-arrow">閱讀 →</span>
 </a>
 
 </div>
