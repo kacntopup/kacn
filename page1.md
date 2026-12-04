@@ -182,6 +182,10 @@ description: ka-cn充值海外抖音儲值、B站電池、快手快幣、小紅�
 <span class="article-item-title">抖音钻石充值算怎么划算？kacn / ka-cn 海外充值价格实测</span>
 <span class="article-arrow">閱讀 →</span>
 </a>
+ <a href="ka-cn-pingtai-xuanze.html" class="article-item">
+<span class="article-item-title">海外充值平台怎么选才不踩坑？我按三个问题筛，最后留下了 ka-cn</span>
+<span class="article-arrow">閱讀 →</span>
+</a>
 
 </div>
 
