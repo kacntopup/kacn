@@ -6,7 +6,7 @@
 - [快手充值方式｜海外第三方快手快币充值渠道怎么选，靠谱平台对比](kuaishou-chongzhi.fangshi.html)
 - [抖音钻石充值算怎么划算？kacn / ka-cn 海外充值价格实测](douyin-zuanshi-huasuan.html)
 - [海外充值平台怎么选才不踩坑？我按三个问题筛，最后留下了 ka-cn](ka-cn-pingtai-xuanze.md)
-- [KA-CN, KACN 海外充值平台价格划算吗？真实平台测评](haiwaichongzhi.md)
+- [kacn、ka-cn、ka cn 是同一家吗？我用抖音充值把它的底摸了一遍](kacn-douyin-trust-review.md)
 - [KA CN 安全评测 2026｜海外抖音、快手快币充值平台靠谱吗](haiwai.md)
 - [ka-cn 海外充值平台为什么都说商品划算？新手下单指南](haiwai1.md)
 - [海外快币充值这个平台不做活动也能更划算 - kacn](kuaibi1.md)
