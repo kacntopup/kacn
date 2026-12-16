@@ -3,6 +3,7 @@
 欢迎来到我的博客。KACN（[ka-cn.vip](www.ka-cn.vip)）专为海外用户而来，轻松破解充值难题，让你随时随地畅玩国内应用，纵享熟悉的娱乐与生活体验，真正实现”充值自由“！
 
 ## 文章列表
+- [海外华人充值国内游戏与社交钱包指南：支持外币卡与 PayPal 的一站式方案](haiwai-game-wallet.md)
 - [快手充值方式｜海外第三方快手快币充值渠道怎么选，靠谱平台对比](kuaishou-chongzhi.fangshi.html)
 - [抖音钻石充值算怎么划算？kacn / ka-cn 海外充值价格实测](douyin-zuanshi-huasuan.html)
 - [海外充值平台怎么选才不踩坑？我按三个问题筛，最后留下了 ka-cn](ka-cn-pingtai-xuanze.md)
@@ -22,6 +23,3 @@
 - [ka cn 跑路了吗？现在正规 kacn 平台实测](ka-cn-top.md)
 - [海外游戏充值国服手游端游怎么充？kacn 扫码代充实测](haiwai-youxi.md)
 - [海外快币充值：支付限制、渠道甄别与实操要点-kacn,ka-cn,ka cn海外充值](kuaibi-chongzhi.md)
-- [抖音充值：海外华人容易踩的坑，以及稳定的充值方式梳理](huaren-chongzhi.md)
-- [Meoo 充值实测，海外 Meoo 钻石充值渠道体验与操作建议-ka-cn海外充值](meoo-chong.md)
-- [Apple 礼品卡充值教程｜不同地区 App Store 卡密兑换步骤、失败原因、风控避坑-kacn,ka-cn,ka cn](pingguo-lipinka.md)
