@@ -22,7 +22,7 @@
 - [海外快币充值这个平台不做活动也能更划算 - kacn](kuaibi1.md)
 - [海外用户大陆抖音充值优惠避坑攻略｜怎么判断抖币折扣真假](daludouyin.md)
 - [抖音钻石充值｜ka cn 海外抖币充值价格评测](doubi2.md)
-- [海外快币充值怎么选平台？kacn 海外充值平台](kuaishoubi.md)
+- [TikTok Coins Recharge Guide 2026: How to Buy TikTok Coins Cheaper (Web vs. App & Overseas Payment)](gh7_kacn_tiktok_2026.md)
 - [人在海外怎么充值快手快币？地区支付限制怎么解决？](kuaibi-1.md)
 - [海外充值抖音有哪些靠谱渠道选择？海外华人充值避坑指南](kacn-douyin.md)
 - [海外快币充值：支付限制、渠道甄别与实操要点-kacn,ka-cn,ka cn海外充值](kuaibi-chongzhi.md)
